@@ -111,7 +111,7 @@
     <section class="container page-hero">
       <span class="eyebrow" data-i18n-key="pricing_eyebrow">LinTO Studio Cloud</span>
       <h1 data-i18n-key="pricing_h1">Simple pricing. Start free, pay when it pays off.</h1>
-      <p class="subtitle" data-i18n-key="pricing_sub">One price per person, no surprises. Only live is billed by the minute, with prepaid packs. Prices excluding VAT.</p>
+      <p class="subtitle" data-i18n-key="pricing_sub">Flat prices, no surprises. Only live is billed by the minute, with prepaid packs. Prices excluding VAT.</p>
     </section>
 
     <section class="container pricing">
@@ -125,7 +125,7 @@
           <h3 data-i18n-key="plan_free_title">Free</h3>
           <p class="plan-for" data-i18n-key="plan_free_for">To discover, or for occasional use.</p>
           <div class="price-legend">
-            <span class="price-legend__price">€0</span>
+            <span class="price-legend__price" data-i18n-key="price_free">€0</span>
           </div>
           <p class="price-note" data-i18n-key="plan_free_note">No credit card</p>
           <span class="included" data-i18n-key="included_label">Included</span>
@@ -135,7 +135,7 @@
             <li><span data-i18n-key="pf_free_pack">5-hour transcription pack with 50 AI credits for €10</span><span class="small" data-i18n-key="pf_free_pack_small">one-time payment, no subscription, valid 12 months</span></li>
             <li data-i18n-key="pf_free_api">100 API calls per month</li>
             <li><span data-i18n-key="pf_live_packs">Live transcription and meeting bots</span><span class="small" data-i18n-key="pf_live_packs_free_small">prepaid packs from €45, no free minutes</span></li>
-            <li data-i18n-key="pf_all_editor">Speakers detected and recognized, collaborative editor, subtitles, exports and document templates, sharing, search</li>
+            <li data-i18n-key="pf_all_editor">Speakers detected and recognized, editor, subtitles, exports and document templates, sharing, search</li>
             <li data-i18n-key="pf_one_user">1 user</li>
           </ul>
           <a href="https://studio.linto.ai/" class="btn btn--outline" data-i18n-key="start_free">Start Free</a>
@@ -146,7 +146,7 @@
           <h3 data-i18n-key="plan_premium_title">Premium</h3>
           <p class="plan-for" data-i18n-key="plan_premium_for">Freelancers, private practices, journalists, researchers, small nonprofits.</p>
           <div class="price-legend">
-            <span class="price-legend__price" data-month="€19" data-year="€16">€16</span>
+            <span class="price-legend__price" data-month="€19" data-year="€16" data-i18n-key="price_premium_year" data-i18n-attr="data-month:price_premium_month;data-year:price_premium_year">€16</span>
             <span class="price-legend__period" data-i18n-key="per_month">/month</span>
           </div>
           <p class="price-note" data-show-billing="year" data-i18n-key="plan_premium_note_year">billed €192 per year</p>
@@ -158,7 +158,7 @@
             <li data-i18n-key="pf_unlimited_chat">Unlimited chat over your transcripts*</li>
             <li><span data-i18n-key="pf_live_packs">Live transcription and meeting bots</span><span class="small" data-i18n-key="pf_live_packs_small">16 minutes offered, then prepaid packs from €45</span></li>
             <li data-i18n-key="pf_api_5000">Unlimited API*</li>
-            <li data-i18n-key="pf_all_editor">Speakers detected and recognized, collaborative editor, subtitles, exports and document templates, sharing, search</li>
+            <li data-i18n-key="pf_all_editor">Speakers detected and recognized, editor, subtitles, exports and document templates, sharing, search</li>
             <li data-i18n-key="pf_one_user">1 user</li>
           </ul>
           <a href="https://studio.linto.ai/" class="btn" data-i18n-key="choose_premium">Choose Premium</a>
@@ -168,20 +168,20 @@
           <h3 data-i18n-key="plan_business_title">Business</h3>
           <p class="plan-for" data-i18n-key="plan_business_for">Teams and organizations: firms, local governments, companies, federations.</p>
           <div class="price-legend">
-            <span class="price-legend__price" data-month="€29.99" data-year="€24">€24</span>
+            <span class="price-legend__price" data-month="€29.99" data-year="€24" data-i18n-key="price_business_year" data-i18n-attr="data-month:price_business_month;data-year:price_business_year">€24</span>
             <span class="price-legend__period" data-i18n-key="per_seat_month">/seat/month</span>
           </div>
           <p class="price-note" data-show-billing="year" data-i18n-key="plan_business_note_year">billed €288 per seat per year, from 2 seats</p>
           <p class="price-note" data-show-billing="month" data-i18n-key="plan_business_note_month">billed monthly, from 2 seats</p>
           <span class="included" data-i18n-key="included_label">Included</span>
           <ul class="prices-features">
-            <li><span data-i18n-key="pf_business_all">Unlimited transcription, minutes and chat*, per seat, pooled across the team</span><span class="small" data-i18n-key="pf_business_all_small">a seat is a member who can upload; readers are free</span></li>
-            <li data-i18n-key="pf_invite">Invite members, manage roles</li>
-            <li data-i18n-key="pf_orgs">Several organizations, one subscription each</li>
-            <li data-i18n-key="pf_api_business">API access, fair use*</li>
+            <li><span data-i18n-key="pf_business_all">Unlimited transcription, minutes and chat*</span><span class="small" data-i18n-key="pf_business_all_small">pooled across the team</span></li>
+            <li><span data-i18n-key="pf_members">Unlimited members, with roles</span><span class="small" data-i18n-key="pf_members_small">only contributors, who upload media or start a live transcription, count as a seat; readers are free</span></li>
+            <li data-i18n-key="pf_business_editor">Speakers detected and recognized, collaborative editor, subtitles, exports and document templates, sharing, search</li>
+            <li data-i18n-key="pf_api_5000">Unlimited API*</li>
             <li><span data-i18n-key="pf_live_packs">Live transcription and meeting bots</span><span class="small" data-i18n-key="pf_live_packs_small">16 minutes offered, then prepaid packs from €45</span></li>
+            <li><span data-i18n-key="pf_orgs">Several organizations</span><span class="small" data-i18n-key="pf_orgs_small">each with its own subscription</span></li>
             <li><span data-i18n-key="pf_sso">Single sign-on per organization</span><span class="small" data-i18n-key="pf_sso_small">OpenID Connect, with your own identity provider</span></li>
-            <li><span data-i18n-key="pf_sessions">Live events mode (multiple rooms, AV feeds, scheduling)</span><span class="small" data-i18n-key="on_quote_managed">on quote</span></li>
           </ul>
           <a href="https://studio.linto.ai/" class="btn btn--outline" data-i18n-key="choose_business">Choose Business</a>
         </div>
@@ -199,17 +199,17 @@
         <div class="packs">
           <div class="pack">
             <b>5 h</b>
-            <div class="pack-price">€45</div>
+            <div class="pack-price" data-i18n-key="price_pack_5">€45</div>
             <div class="pack-unit" data-i18n-key="pack_5_unit">€9 per hour</div>
           </div>
           <div class="pack">
             <b>20 h</b>
-            <div class="pack-price">€160</div>
+            <div class="pack-price" data-i18n-key="price_pack_20">€160</div>
             <div class="pack-unit" data-i18n-key="pack_20_unit">€8 per hour</div>
           </div>
           <div class="pack">
             <b>50 h</b>
-            <div class="pack-price">€350</div>
+            <div class="pack-price" data-i18n-key="price_pack_50">€350</div>
             <div class="pack-unit" data-i18n-key="pack_50_unit">€7 per hour</div>
           </div>
         </div>
@@ -233,22 +233,22 @@
           </thead>
           <tbody>
             <tr class="group"><td colspan="4" data-i18n-key="cmp_group_price">Price</td></tr>
-            <tr><td data-i18n-key="cmp_monthly">Monthly</td><td>€0</td><td>€19</td><td><span data-i18n-key="cmp_business_monthly">€29.99 / seat</span></td></tr>
-            <tr><td data-i18n-key="cmp_yearly">Yearly</td><td>€0</td><td>€192</td><td><span data-i18n-key="cmp_business_yearly">€288 / seat</span></td></tr>
-            <tr><td data-i18n-key="cmp_users">Users</td><td>1</td><td>1</td><td><span data-i18n-key="cmp_from_2">from 2 seats, readers free</span></td></tr>
+            <tr><td data-i18n-key="cmp_monthly">Monthly</td><td><span data-i18n-key="price_free">€0</span></td><td><span data-i18n-key="price_premium_month">€19</span></td><td><span data-i18n-key="cmp_business_monthly">€29.99 / seat</span></td></tr>
+            <tr><td data-i18n-key="cmp_yearly">Yearly</td><td><span data-i18n-key="price_free">€0</span></td><td><span data-i18n-key="cmp_premium_yearly">€192</span></td><td><span data-i18n-key="cmp_business_yearly">€288 / seat</span></td></tr>
+            <tr><td data-i18n-key="cmp_users">Users</td><td>1</td><td>1</td><td><span data-i18n-key="cmp_from_2">Unlimited members, 2 seats minimum (only contributors count)</span></td></tr>
             <tr class="group"><td colspan="4" data-i18n-key="cmp_group_usage">Usage</td></tr>
             <tr><td data-i18n-key="cmp_transcription">File transcription</td><td><span data-i18n-key="cmp_free_transcription">2 h / month</span></td><td><span data-i18n-key="cmp_premium_transcription">30 h / month</span></td><td><span data-i18n-key="cmp_unlimited_200_seat">Unlimited*, pooled</span></td></tr>
             <tr><td data-i18n-key="cmp_ai">AI minutes, summaries and chat</td><td><span data-i18n-key="cmp_free_ai">20 credits / month (3 per summary, 1 per message)</span></td><td><span data-i18n-key="cmp_unlimited_300">Unlimited*</span></td><td><span data-i18n-key="cmp_unlimited_300_seat">Unlimited*, pooled</span></td></tr>
-            <tr><td data-i18n-key="cmp_api">API calls</td><td><span data-i18n-key="cmp_100_month">100 / month</span></td><td><span data-i18n-key="cmp_5000_month">Unlimited*</span></td><td><span data-i18n-key="cmp_api_business">Included, fair use*</span></td></tr>
+            <tr><td data-i18n-key="cmp_api">API calls</td><td><span data-i18n-key="cmp_100_month">100 / month</span></td><td><span data-i18n-key="cmp_5000_month">Unlimited*</span></td><td><span data-i18n-key="cmp_api_business">Unlimited*</span></td></tr>
             <tr><td data-i18n-key="cmp_live">Live transcription (microphone, bots)</td><td><span data-i18n-key="cmp_packs_free">Prepaid packs</span></td><td><span data-i18n-key="cmp_packs">16 minutes offered, then prepaid packs</span></td><td><span data-i18n-key="cmp_packs">16 minutes offered, then prepaid packs</span></td></tr>
             <tr><td data-i18n-key="cmp_pack5">5-hour transcription pack with 50 AI credits, €10 one-time</td><td class="yes">✔</td><td class="no">–</td><td class="no">–</td></tr>
             <tr class="group"><td colspan="4" data-i18n-key="cmp_group_features">Features</td></tr>
             <tr><td data-i18n-key="cmp_diarization">Speaker detection and recognition (voice signatures)</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
-            <tr><td data-i18n-key="cmp_editor">Collaborative editor, subtitles (SRT, VTT), transcript exports (DOCX, PDF, TXT, JSON), LinTO document templates</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
+            <tr><td data-i18n-key="cmp_editor">Editor, subtitles (SRT, VTT), transcript exports (DOCX, PDF, TXT, JSON), LinTO document templates</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_ai_export">AI minutes as DOCX, custom document templates</td><td><span data-i18n-key="cmp_pdf_only">PDF only</span></td><td class="yes">✔</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_bots">Meeting bots: Teams, Jitsi, BigBlueButton, Visio (La Suite numérique)</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_sharing">Sharing and search</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td></tr>
-            <tr><td data-i18n-key="cmp_invite">Invite members</td><td class="no">–</td><td class="no">–</td><td class="yes">✔</td></tr>
+            <tr><td data-i18n-key="cmp_invite">Invite members, roles, collaborative editing</td><td class="no">–</td><td class="no">–</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_orgs">Several organizations (one subscription each)</td><td class="no">–</td><td class="no">–</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_sso">Single sign-on per organization</td><td class="no">–</td><td class="no">–</td><td class="yes">✔</td></tr>
             <tr><td data-i18n-key="cmp_sessions">Live events mode (multiple rooms, AV feeds, scheduling)</td><td class="no">–</td><td class="no">–</td><td><a href="/live/" data-i18n-key="cmp_on_quote">on quote</a></td></tr>
